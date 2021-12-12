@@ -24,6 +24,6 @@ Finally, one of the most important AWS benefits is its flexibility. It enables y
 # 1. Getting Started
 
 <p align="center">
-  <img width="800" height="300" src="https://github.com/simonrenauld/03-Web-Mapping/blob/main/01-Leaflet-Dashboard/images/2021-09-20.png"/>
+  <img width="800" height="300" src="https://github.com/simonrenauld/simonrenauld.github.io/blob/main/images/amazonAI_ML.PNG"/>
 </p>
 
