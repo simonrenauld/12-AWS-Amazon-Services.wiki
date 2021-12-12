@@ -27,3 +27,4 @@ Finally, one of the most important AWS benefits is its flexibility. It enables y
   <img width="800" height="600" src="https://github.com/simonrenauld/simonrenauld.github.io/blob/main/images/amazonAI_ML.PNG"/>
 </p>
 
+## 1.1. Data Ingestion and Data Lakes with Amazon S3 and AWS Lake Formation
