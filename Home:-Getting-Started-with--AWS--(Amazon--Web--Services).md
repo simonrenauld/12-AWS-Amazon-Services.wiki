@@ -32,5 +32,9 @@ Finally, one of the most important AWS benefits is its flexibility. It enables y
 <p align="center">
   <img width="800" height="600" src="https://github.com/simonrenauld/12-AWS-Amazon-Services/blob/main/oreilly_book/img/outline.png"/>
 </p>
+## 1.1. QuickStart Install
 
-## 1.1. Data Ingestion and Data Lakes with Amazon S3 and AWS Lake Formation
+https://github.com/simonrenauld/12-AWS-Amazon-Services/tree/main/oreilly_book
+
+
+## 1.2. Data Ingestion and Data Lakes with Amazon S3 and AWS Lake Formation
