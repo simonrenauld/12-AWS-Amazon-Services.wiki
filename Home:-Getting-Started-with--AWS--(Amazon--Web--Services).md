@@ -40,3 +40,5 @@ https://github.com/simonrenauld/12-AWS-Amazon-Services/tree/main/oreilly_book
 
 
 ## 1.2. Data Ingestion and Data Lakes with Amazon S3 and AWS Lake Formation
+
+Amazon Athena is an interactive query service that makes it easy to analyze data in Amazon S3 using standard SQL. With Athena, we can query raw data—including encrypted data—directly from our S3-based data lake.
